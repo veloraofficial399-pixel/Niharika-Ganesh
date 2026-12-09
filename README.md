@@ -1,4 +1,4 @@
-# Niharika & Ganesh: wedding invitation
+# Niharika & Sai: wedding invitation
 
 Digital wedding invitation made by [Velora](https://wa.me/917025423395).
 
